@@ -1,12 +1,48 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">Klaxon</string>
-    <string name="alarm_on">Alarm on</string>
-    <string name="repeat_daily">Repeat daily</string>
-    <string name="dismiss">Dismiss</string>
-    <string name="alarm_ringing">Alarm ringing</string>
-    <string name="hint_no_settings">One alarm. No accounts, no internet, no ads. Volume is raised automatically when it rings.</string>
+    <!-- BCP 47 tag of the language this file is written in. Day names and digits are drawn
+         from it, so every translation must set its own. en-US rather than en: Android keeps
+         en-US loaded in every process, while plain en costs a lookup at launch. -->
+    <string name="language">en-US</string>
+
+    <!-- Alarm list -->
+    <string name="add_alarm">Add alarm</string>
+    <string name="no_alarms">No alarms yet</string>
+    <string name="no_alarms_hint">Tap + to add your first one.</string>
+    <string name="all_off">All alarms are off</string>
+    <string name="all_off_hint">Switch one on and it rings at full volume.</string>
+    <string name="rings_soon">Rings in under a minute</string>
+    <string name="rings_in">Rings in %1$s</string>
+    <string name="span_days">%1$d d</string>
+    <string name="span_hours">%1$d h</string>
+    <string name="span_minutes">%1$d min</string>
+    <string name="today">Today</string>
+    <string name="tomorrow">Tomorrow</string>
+    <string name="day_and_time">%1$s, %2$s</string>
+
+    <!-- Repeat -->
+    <string name="once">Once</string>
+    <string name="every_day">Every day</string>
+    <string name="weekdays">Weekdays</string>
+    <string name="weekends">Weekends</string>
+
+    <!-- Alarm editor -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="hour">Hour</string>
+    <string name="minute">Minute</string>
+
+    <!-- Permissions -->
+    <string name="setup_title">Finish setup</string>
+    <string name="setup_body">Without these, an alarm can ring late or stay hidden behind the lock screen.</string>
     <string name="grant_exact">Allow exact alarms</string>
     <string name="grant_fullscreen">Allow full-screen alarm</string>
     <string name="grant_notifications">Allow notifications</string>
+
+    <!-- Ringing -->
+    <string name="alarm">Alarm</string>
+    <string name="alarm_ringing">Alarm ringing</string>
+    <string name="dismiss">Dismiss</string>
 </resources>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F4F2EE</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text">#17181C</color>
+    <color name="text_dim">#666A73</color>
+    <color name="text_off">#A6A9B0</color>
+    <color name="accent">#B84A0A</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="outline">#D9D5CE</color>
+    <color name="banner">#FBE7D6</color>
+    <color name="danger">#B3261E</color>
+
+    <!-- The ringing screen stays dark in both themes: it lights up in a dark room. -->
+    <color name="ring_bg">#0B0C10</color>
+    <color name="ring_text">#F1F2F4</color>
+    <color name="ring_text_dim">#9A9DA6</color>
+    <color name="ring_accent">#FFA94D</color>
+    <color name="ring_on_accent">#1A1206</color>
+
+    <color name="icon_bg_start">#FFB04A</color>
+    <color name="icon_bg_end">#EE661B</color>
+
+    <!-- Dark icons on the light system bars. -->
+    <bool name="light_bars">true</bool>
+</resources>

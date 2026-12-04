@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#0F1014</color>
+    <color name="surface">#1B1D23</color>
+    <color name="text">#F1F2F4</color>
+    <color name="text_dim">#9A9DA6</color>
+    <color name="text_off">#5A5D66</color>
+    <color name="accent">#FFA94D</color>
+    <color name="on_accent">#1A1206</color>
+    <color name="outline">#343741</color>
+    <color name="banner">#2B2117</color>
+    <color name="danger">#F2B8B5</color>
+
+    <bool name="light_bars">false</bool>
+</resources>

@@ -7,6 +7,10 @@ import android.content.Intent;
 import android.os.Build;
 import android.os.Bundle;
 import android.widget.Button;
+import android.widget.TextView;
+
+import java.text.SimpleDateFormat;
+import java.util.Date;
 
 /** Full-screen ringing screen shown over the lock screen; Dismiss stops the service. */
 public class AlarmRingActivity extends Activity {
@@ -21,6 +25,8 @@ public class AlarmRingActivity extends Activity {
         if (km != null && Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) km.requestDismissKeyguard(this, null);
 
         setContentView(R.layout.activity_ring);
+        TextView date = findViewById(R.id.date);
+        date.setText(new SimpleDateFormat("EEEE, d MMMM", Format.appLocale(this)).format(new Date()));
         Button dismiss = findViewById(R.id.btnDismiss);
         dismiss.setOnClickListener(v -> dismissAlarm());
     }

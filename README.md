@@ -1,11 +1,15 @@
 # Klaxon
 
-A tiny, fully-local Android alarm clock. One screen, one alarm, no settings spiral,
+A tiny, fully-local Android alarm clock. As many alarms as you need, no settings spiral,
 no accounts, no internet, no ads, no subscriptions.
 
 ## What it does
-- Pick a time, flip **Alarm on**. That's it.
-- **Repeat daily** optional.
+- **Any number of alarms.** Tap **+**, spin the wheels to a time, **Save**. Tap a card to
+  change or delete it; flip its switch to turn it on or off.
+- **Repeat on the days you pick.** No days picked means it rings once and switches itself
+  off; pick some and it rings every week on those days.
+- The top of the list always says **how long until the next alarm rings**.
+- Follows the system light/dark theme, 12/24-hour clock, language and first day of the week.
 - Schedules with `AlarmManager.setAlarmClock(...)` — the strongest exact-alarm API,
   exempt from Doze; falls back to `setAndAllowWhileIdle` if exact-alarm permission
   isn't granted; reschedules automatically after reboot / time changes.
@@ -20,21 +24,37 @@ no accounts, no internet, no ads, no subscriptions.
 - Full-screen ringing screen over the lock screen (`USE_FULL_SCREEN_INTENT`,
   `setShowWhenLocked`, `setTurnScreenOn`); big **Dismiss** button.
 
+## Built to stay fast
+- **No libraries at all**, not even AndroidX: only framework widgets. The release APK is
+  under 40 KB.
+- **One system alarm, however many alarms you have.** Only the soonest one is registered
+  with `AlarmManager`; when it rings, the next one is registered.
+- **Launch does the minimum.** The time wheels and the permission card are built the first
+  time they are shown, not at startup; the switches are plain shapes instead of the stock
+  animated ones; and the window paints its own background so nothing is drawn twice.
+- **Alarms are one short string** in `SharedPreferences`, parsed once per process — no
+  database to open before the alarm can ring.
+- The list recycles its cards and redraws once a minute, and only while it is on screen.
+
 ## Honest limits
 - No app can *guarantee* ringing on every device: **hardware mute, a broken speaker,
   dead battery, force-stop, or aggressive vendor battery killers** can still stop it.
   On some phones (Xiaomi/Oppo/etc.) you must allow autostart / disable battery
   optimization for reliability. DND can silence things if you disallow alarms.
 - "Speaker + earbuds simultaneously" is best-effort; many devices route to one output.
+- Alarms that fall in the same minute ring once, and an alarm that comes due while
+  another is still ringing joins it rather than starting over.
 
 ## Build
-Requires JDK 17+, Android SDK, Gradle. Project was built with Gradle 9.5.0,
-Android Gradle Plugin 9.3.1, compileSdk 35, minSdk 26.
+Requires JDK 17+ and the Android SDK (`sdk.dir` in `local.properties`). The wrapper
+fetches Gradle 9.5.0; the project uses Android Gradle Plugin 9.3.1, compileSdk 35, minSdk 26.
 
 ```sh
-gradle assembleDebug           # -> app/build/outputs/apk/debug/app-debug.apk
-gradle assembleRelease
+./gradlew assembleDebug        # -> app/build/outputs/apk/debug/app-debug.apk
+./gradlew assembleRelease      # -> app/build/outputs/apk/release/app-release-unsigned.apk
 ```
 Install: `adb install -r app/build/outputs/apk/debug/app-debug.apk`
+
+The release build is shrunk with R8 and comes out unsigned; sign it before installing.
 
 No third-party libraries. 100% on-device; the app has no network code.

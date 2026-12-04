@@ -75,7 +75,7 @@ public class AlarmService extends Service {
                 : new Notification.Builder(this);
         b.setContentTitle(getString(R.string.app_name))
          .setContentText(getString(R.string.alarm_ringing))
-         .setSmallIcon(R.drawable.ic_launcher)
+         .setSmallIcon(R.drawable.ic_stat_alarm)
          .setCategory(Notification.CATEGORY_ALARM)
          .setPriority(Notification.PRIORITY_MAX)
          .setOngoing(true)
