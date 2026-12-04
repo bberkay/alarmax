@@ -1,4 +1,4 @@
-package io.github.bberkay.klaxon;
+package io.github.bberkay.alarm;
 
 import android.app.Activity;
 import android.app.Dialog;
@@ -40,7 +40,7 @@ public final class AlarmEditor {
     private Boolean hourWheelIs24;
 
     public AlarmEditor(Activity activity, Callback callback) {
-        dialog = new Dialog(activity, R.style.Theme_Klaxon_Sheet);
+        dialog = new Dialog(activity, R.style.Theme_App_Sheet);
         dialog.setContentView(R.layout.sheet_alarm);
         dialog.setCanceledOnTouchOutside(true);
         dialog.getWindow().setGravity(Gravity.BOTTOM);

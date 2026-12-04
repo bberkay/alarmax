@@ -23,7 +23,7 @@
             android:gravity="center"
             android:layoutDirection="ltr"
             android:orientation="horizontal"
-            android:theme="@style/ThemeOverlay.Klaxon.Picker">
+            android:theme="@style/ThemeOverlay.App.Picker">
 
             <NumberPicker
                 android:id="@+id/hour"
@@ -83,7 +83,7 @@
 
             <Button
                 android:id="@+id/delete"
-                style="@style/Widget.Klaxon.TextButton"
+                style="@style/Widget.App.TextButton"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/delete"
@@ -96,14 +96,14 @@
 
             <Button
                 android:id="@+id/cancel"
-                style="@style/Widget.Klaxon.TextButton"
+                style="@style/Widget.App.TextButton"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="@string/cancel" />
 
             <Button
                 android:id="@+id/save"
-                style="@style/Widget.Klaxon.Button"
+                style="@style/Widget.App.Button"
                 android:layout_width="wrap_content"
                 android:layout_height="44dp"
                 android:layout_marginStart="6dp"

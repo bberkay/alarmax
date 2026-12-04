@@ -1,11 +1,11 @@
 plugins { id 'com.android.application' }
 
 android {
-    namespace 'io.github.bberkay.klaxon'
+    namespace 'io.github.bberkay.alarm'
     compileSdk 35
 
     defaultConfig {
-        applicationId 'io.github.bberkay.klaxon'
+        applicationId 'io.github.bberkay.alarm'
         minSdk 26
         targetSdk 35
         versionCode 1

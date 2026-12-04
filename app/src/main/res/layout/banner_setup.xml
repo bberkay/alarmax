@@ -28,7 +28,7 @@
 
     <Button
         android:id="@+id/btnExact"
-        style="@style/Widget.Klaxon.TextButton"
+        style="@style/Widget.App.TextButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="-12dp"
@@ -36,7 +36,7 @@
 
     <Button
         android:id="@+id/btnFullscreen"
-        style="@style/Widget.Klaxon.TextButton"
+        style="@style/Widget.App.TextButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="-12dp"
@@ -44,7 +44,7 @@
 
     <Button
         android:id="@+id/btnNotifications"
-        style="@style/Widget.Klaxon.TextButton"
+        style="@style/Widget.App.TextButton"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginStart="-12dp"

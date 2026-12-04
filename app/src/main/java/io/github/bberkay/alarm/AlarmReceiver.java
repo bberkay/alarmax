@@ -1,4 +1,4 @@
-package io.github.bberkay.klaxon;
+package io.github.bberkay.alarm;
 
 import android.content.BroadcastReceiver;
 import android.content.Context;

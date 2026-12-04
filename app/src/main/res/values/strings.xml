@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Klaxon</string>
+    <string name="app_name">Horoz</string>
     <!-- BCP 47 tag of the language this file is written in. Day names and digits are drawn
          from it, so every translation must set its own. en-US rather than en: Android keeps
          en-US loaded in every process, while plain en costs a lookup at launch. -->

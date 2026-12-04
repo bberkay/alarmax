@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Dark navigation-bar icons arrived in API 27; below that the bar keeps its default colour. -->
-    <style name="Base.Theme.Klaxon" parent="Platform.Theme.Klaxon">
+    <style name="Base.Theme.App" parent="Platform.Theme.App">
         <item name="android:navigationBarColor">@color/bg</item>
         <item name="android:windowLightNavigationBar">@bool/light_bars</item>
     </style>

@@ -1,4 +1,4 @@
-package io.github.bberkay.klaxon;
+package io.github.bberkay.alarm;
 
 import android.content.Context;
 import android.text.format.DateFormat;

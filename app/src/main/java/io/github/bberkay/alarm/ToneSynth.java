@@ -1,4 +1,4 @@
-package io.github.bberkay.klaxon;
+package io.github.bberkay.alarm;
 
 /** Generates a loud, loopable 16-bit PCM mono ringtone. No audio files needed. */
 public final class ToneSynth {
