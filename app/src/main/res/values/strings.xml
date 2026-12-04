@@ -42,7 +42,6 @@
     <string name="grant_notifications">Allow notifications</string>
 
     <!-- Ringing -->
-    <string name="alarm">Alarm</string>
     <string name="alarm_ringing">Alarm ringing</string>
     <string name="dismiss">Dismiss</string>
 </resources>

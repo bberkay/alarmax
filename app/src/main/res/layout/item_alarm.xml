@@ -22,10 +22,9 @@
             android:id="@+id/time"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:fontFamily="sans-serif-light"
             android:fontFeatureSettings="tnum"
             android:textColor="@color/alarm_time"
-            android:textSize="42sp" />
+            android:textSize="40sp" />
 
         <TextView
             android:id="@+id/summary"

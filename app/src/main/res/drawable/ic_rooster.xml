@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A crowing rooster. It keeps clear of the corners, so it also sits inside a circle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="72dp"
+    android:height="72dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+    <!-- Comb -->
+    <path
+        android:fillColor="@color/rooster_comb"
+        android:pathData="M18,18.5a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0M24,12.5a7,7 0 1,0 14,0a7,7 0 1,0 -14,0M34,17a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0" />
+    <!-- Neck -->
+    <path
+        android:fillColor="@color/rooster_feathers"
+        android:pathData="M17.5,33C16.5,45 15.5,53 14,60q4,5 8,0q4,5 8,0q4,5 8,0q4,5 8,0C46,53 46.2,44 46.5,33z" />
+    <!-- Head -->
+    <path
+        android:fillColor="@color/rooster_feathers"
+        android:pathData="M17,31a15,15 0 1,0 30,0a15,15 0 1,0 -30,0" />
+    <!-- Beak, open -->
+    <path
+        android:fillColor="@color/rooster_beak"
+        android:pathData="M45,24.5L59.5,28L45,32zM45,33L55,37L45,38.5z"
+        android:strokeWidth="1.6"
+        android:strokeColor="@color/rooster_beak"
+        android:strokeLineJoin="round" />
+    <!-- Wattle -->
+    <path
+        android:fillColor="@color/rooster_comb"
+        android:pathData="M42.5,45.5a4,6.5 0 1,0 8,0a4,6.5 0 1,0 -8,0" />
+    <!-- Eye -->
+    <path
+        android:fillColor="@color/rooster_eye"
+        android:pathData="M35,27.5a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0" />
+</vector>
