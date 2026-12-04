@@ -1,4 +1,4 @@
-package com.simplealarm;
+package io.github.bberkay.klaxon;
 
 import android.app.Notification;
 import android.app.NotificationChannel;
@@ -22,7 +22,7 @@ import android.os.Vibrator;
 /** Foreground service: wakelock + forced max volume + dual output + vibration + ringing UI. */
 public class AlarmService extends Service {
 
-    public static final String ACTION_DISMISS = "com.simplealarm.DISMISS";
+    public static final String ACTION_DISMISS = "io.github.bberkay.klaxon.DISMISS";
     private static final String CHANNEL_ID = "alarm_ringing";
     private static final int NOTIF_ID = 1001;
 
@@ -103,7 +103,7 @@ public class AlarmService extends Service {
         // 1. Wake the CPU so audio + vibration can't be cut short.
         PowerManager pm = (PowerManager) getSystemService(Context.POWER_SERVICE);
         if (pm != null) {
-            wakeLock = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "SimpleAlarm:ring");
+            wakeLock = pm.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "Klaxon:ring");
             wakeLock.setReferenceCounted(false);
             wakeLock.acquire();
         }

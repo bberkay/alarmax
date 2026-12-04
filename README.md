@@ -1,4 +1,4 @@
-# Simple Alarm
+# Klaxon
 
 A tiny, fully-local Android alarm clock. One screen, one alarm, no settings spiral,
 no accounts, no internet, no ads, no subscriptions.

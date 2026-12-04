@@ -1,4 +1,4 @@
-package com.simplealarm;
+package io.github.bberkay.klaxon;
 
 import android.app.Activity;
 import android.app.KeyguardManager;

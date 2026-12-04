@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Simple Alarm</string>
+    <string name="app_name">Klaxon</string>
     <string name="alarm_on">Alarm on</string>
     <string name="repeat_daily">Repeat daily</string>
     <string name="dismiss">Dismiss</string>

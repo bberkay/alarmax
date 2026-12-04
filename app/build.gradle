@@ -1,11 +1,11 @@
 plugins { id 'com.android.application' }
 
 android {
-    namespace 'com.simplealarm'
+    namespace 'io.github.bberkay.klaxon'
     compileSdk 35
 
     defaultConfig {
-        applicationId 'com.simplealarm'
+        applicationId 'io.github.bberkay.klaxon'
         minSdk 26
         targetSdk 35
         versionCode 1
