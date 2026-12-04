@@ -11,6 +11,7 @@ import android.content.res.Configuration;
 import android.net.Uri;
 import android.os.Build;
 import android.os.Bundle;
+import android.os.Looper;
 import android.provider.Settings;
 import android.view.View;
 import android.view.ViewGroup;
@@ -83,8 +84,11 @@ public class MainActivity extends Activity implements AlarmEditor.Callback {
         findViewById(R.id.fab).setOnClickListener(v -> edit(null));
 
         // A force-stop wipes the system alarm without telling us; opening the app puts it back.
-        // Posted so it runs once the first frame is on its way, not before it.
-        list.post(() -> AlarmScheduler.sync(this));
+        // It waits for an idle moment so that it never holds up the first frame.
+        Looper.myQueue().addIdleHandler(() -> {
+            AlarmScheduler.sync(this);
+            return false;
+        });
 
         requestNotificationPermission();
     }
