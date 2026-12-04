@@ -34,11 +34,12 @@ public class MainActivity extends Activity implements AlarmEditor.Callback {
     private ArrayList<Alarm> alarms;
     private Format format;
     private AlarmEditor editor;
+    private SoundPicker soundPicker;
     private Toast toast;
 
     private ListView list;
     private View header;
-    private TextView nextTitle, nextDetail;
+    private TextView nextTitle, nextDetail, sound;
     private View banner, btnExact, btnFullscreen, btnNotifications; // null until a permission is missing
 
     private final BaseAdapter adapter = new BaseAdapter() {
@@ -76,6 +77,9 @@ public class MainActivity extends Activity implements AlarmEditor.Callback {
         header = getLayoutInflater().inflate(R.layout.header_main, list, false);
         nextTitle = header.findViewById(R.id.nextTitle);
         nextDetail = header.findViewById(R.id.nextDetail);
+        sound = header.findViewById(R.id.sound);
+        sound.setOnClickListener(v -> pickSound());
+        showSound();
         list.addHeaderView(header, null, false);
         list.setItemsCanFocus(true);
         list.setAdapter(adapter);
@@ -113,10 +117,12 @@ public class MainActivity extends Activity implements AlarmEditor.Callback {
         super.onStop();
         unregisterReceiver(clock);
         AlarmStore.clearListener(onAlarmsChanged);
+        if (soundPicker != null) soundPicker.stop();
     }
 
     @Override protected void onDestroy() {
         if (editor != null) editor.dismiss();
+        if (soundPicker != null) soundPicker.dismiss();
         super.onDestroy();
     }
 
@@ -124,6 +130,7 @@ public class MainActivity extends Activity implements AlarmEditor.Callback {
         super.onConfigurationChanged(newConfig);
         fitContentWidth(newConfig);
         if (editor != null) editor.fitWidth();
+        if (soundPicker != null) soundPicker.fit();
     }
 
     @Override public void onSave(Alarm alarm, int hour, int minute, int days) {
@@ -151,6 +158,18 @@ public class MainActivity extends Activity implements AlarmEditor.Callback {
     private void edit(Alarm alarm) {
         if (editor == null) editor = new AlarmEditor(this, this);
         editor.show(alarm, format);
+    }
+
+    private void pickSound() {
+        if (soundPicker == null) soundPicker = new SoundPicker(this, this::showSound);
+        soundPicker.show();
+    }
+
+    private void showSound() {
+        String title = AlarmStore.getSoundTitle(this);
+        if (title == null) title = getString(R.string.sound_builtin);
+        sound.setText(title);
+        sound.setContentDescription(getString(R.string.sound_description, title));
     }
 
     private void refresh() {

@@ -34,6 +34,11 @@
     <string name="hour">Hour</string>
     <string name="minute">Minute</string>
 
+    <!-- Alarm sound -->
+    <string name="sound_title">Alarm sound</string>
+    <string name="sound_builtin">Loud beep</string>
+    <string name="sound_description">Alarm sound: %1$s</string>
+
     <!-- Permissions -->
     <string name="setup_title">Finish setup</string>
     <string name="setup_body">Without these, an alarm can ring late or stay hidden behind the lock screen.</string>

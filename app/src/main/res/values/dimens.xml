@@ -4,4 +4,5 @@
     <!-- Wide screens keep the list and the editor in a readable column. -->
     <dimen name="content_max_width">560dp</dimen>
     <dimen name="sheet_max_width">480dp</dimen>
+    <dimen name="sound_row_height">52dp</dimen>
 </resources>

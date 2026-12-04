@@ -145,7 +145,7 @@ public class AlarmService extends Service {
 
         // 4. Dual output: speaker + connected earbuds/headset at once (best effort).
         player = new DualOutputPlayer();
-        try { player.start(this, audioManager, usage); } catch (Exception ignored) {}
+        try { player.start(this, audioManager, usage, AlarmStore.getSound(this)); } catch (Exception ignored) {}
 
         // 5. Strong repeating vibration independent of sound.
         try {

@@ -29,6 +29,24 @@
             android:text="@string/app_name"
             android:textColor="@color/text"
             android:textSize="18sp" />
+
+        <!-- The sound alarms ring with; tap to pick another. -->
+        <TextView
+            android:id="@+id/sound"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:background="@drawable/pill"
+            android:drawableStart="@drawable/ic_sound"
+            android:drawablePadding="6dp"
+            android:drawableTint="@color/text_dim"
+            android:ellipsize="end"
+            android:gravity="center_vertical"
+            android:maxWidth="200dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="16dp"
+            android:singleLine="true"
+            android:textColor="@color/text_dim"
+            android:textSize="14sp" />
     </LinearLayout>
 
     <TextView

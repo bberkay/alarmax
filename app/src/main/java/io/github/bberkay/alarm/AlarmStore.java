@@ -2,6 +2,7 @@ package io.github.bberkay.alarm;
 
 import android.content.Context;
 import android.content.SharedPreferences;
+import android.net.Uri;
 
 import java.util.ArrayList;
 
@@ -12,6 +13,8 @@ import java.util.ArrayList;
 public final class AlarmStore {
     private static final String PREFS = "alarms";
     private static final String KEY_ALARMS = "alarms";
+    private static final String KEY_SOUND = "sound";
+    private static final String KEY_SOUND_TITLE = "sound_title";
 
     private static ArrayList<Alarm> alarms;
     private static Runnable listener;
@@ -50,6 +53,25 @@ public final class AlarmStore {
                .append(a.days).append(' ').append(a.enabled ? 1 : 0).append(';');
         }
         prefs(ctx).edit().putString(KEY_ALARMS, out.toString()).apply();
+    }
+
+    /** The system sound alarms ring with, or null for the built-in beep. */
+    public static Uri getSound(Context ctx) {
+        String sound = prefs(ctx).getString(KEY_SOUND, null);
+        return sound == null ? null : Uri.parse(sound);
+    }
+
+    /** That sound's name, saved beside it so that showing it never costs a media lookup. */
+    public static String getSoundTitle(Context ctx) {
+        return prefs(ctx).getString(KEY_SOUND_TITLE, null);
+    }
+
+    /** {@code sound} null goes back to the built-in beep. */
+    public static void setSound(Context ctx, Uri sound, String title) {
+        prefs(ctx).edit()
+                .putString(KEY_SOUND, sound == null ? null : sound.toString())
+                .putString(KEY_SOUND_TITLE, sound == null ? null : title)
+                .apply();
     }
 
     /** The visible screen registers here to hear about changes made behind its back. */

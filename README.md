@@ -9,6 +9,8 @@ no accounts, no internet, no ads, no subscriptions.
 - **Repeat on the days you pick.** No days picked means it rings once and switches itself
   off; pick some and it rings every week on those days.
 - The top of the list always says **how long until the next alarm rings**.
+- **Pick the sound.** The button beside the name opens a list of the built-in loud beep
+  and the phone's own alarm sounds; tapping one plays it. All alarms share the choice.
 - Follows the system light/dark theme, 12/24-hour clock, language and first day of the week.
 - Schedules with `AlarmManager.setAlarmClock(...)` — the strongest exact-alarm API,
   exempt from Doze; falls back to `setAndAllowWhileIdle` if exact-alarm permission
@@ -16,8 +18,9 @@ no accounts, no internet, no ads, no subscriptions.
 - At ring time: acquires a wakelock, starts a **media-playback foreground service**,
   raises **alarm stream volume to max** (saves & restores your previous volume),
   grabs **audio focus**, falls back to **raising the media stream** if the alarm
-  stream can't be raised, plays a **loud looping synthesized tone**, and vibrates.
-- **Dual output (best effort):** one `AudioTrack` per output device with
+  stream can't be raised, **loops the chosen sound**, and vibrates. If that sound
+  can't be opened or breaks off, the built-in synthesized beep takes over.
+- **Dual output (best effort):** one player per output device with
   `setPreferredDevice`, so the **speaker AND connected earbuds/headset can play at
   once**. Android normally routes to a single output; whether both physically sound
   depends on your phone's audio hardware — stock Android cannot guarantee it.
@@ -26,7 +29,7 @@ no accounts, no internet, no ads, no subscriptions.
 
 ## Built to stay fast
 - **No libraries at all**, not even AndroidX: only framework widgets. The release APK is
-  under 40 KB.
+  about 45 KB.
 - **One system alarm, however many alarms you have.** Only the soonest one is registered
   with `AlarmManager`; when it rings, the next one is registered.
 - **Launch does the minimum.** The time wheels and the permission card are built the first
@@ -35,6 +38,7 @@ no accounts, no internet, no ads, no subscriptions.
 - **Alarms are one short string** in `SharedPreferences`, parsed once per process — no
   database to open before the alarm can ring.
 - The list recycles its cards and redraws once a minute, and only while it is on screen.
+- The phone's sounds are looked up on a background thread, and only when you open the list.
 
 ## Honest limits
 - No app can *guarantee* ringing on every device: **hardware mute, a broken speaker,
@@ -42,6 +46,8 @@ no accounts, no internet, no ads, no subscriptions.
   On some phones (Xiaomi/Oppo/etc.) you must allow autostart / disable battery
   optimization for reliability. DND can silence things if you disallow alarms.
 - "Speaker + earbuds simultaneously" is best-effort; many devices route to one output.
+  For a system sound it also needs Android 9 or later; on Android 8 only the built-in
+  beep is sent to both.
 - Alarms that fall in the same minute ring once, and an alarm that comes due while
   another is still ringing joins it rather than starting over.
 
