@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Simple Alarm</string>
+    <string name="alarm_on">Alarm on</string>
+    <string name="repeat_daily">Repeat daily</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="alarm_ringing">Alarm ringing</string>
+    <string name="hint_no_settings">One alarm. No accounts, no internet, no ads. Volume is raised automatically when it rings.</string>
+    <string name="grant_exact">Allow exact alarms</string>
+    <string name="grant_fullscreen">Allow full-screen alarm</string>
+    <string name="grant_notifications">Allow notifications</string>
+</resources>
