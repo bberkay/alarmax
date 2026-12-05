@@ -1,25 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="bg">#F3F7FA</color>
+    <!-- The palette is the rooster's: its amber, its red, its plum and its slate. -->
+    <color name="bg">#FAF6F0</color>
     <color name="surface">#FFFFFF</color>
-    <color name="text">#17202A</color>
-    <color name="text_dim">#5E6B78</color>
-    <color name="text_off">#A9B3BD</color>
-    <color name="accent">#1F6FAE</color>
-    <color name="on_accent">#FFFFFF</color>
-    <color name="outline">#D5DEE6</color>
-    <color name="banner">#E1EEF8</color>
-    <color name="danger">#B3261E</color>
-    <color name="switch_on">#1F6FAE</color>
-    <color name="switch_off">#C5CFD8</color>
+    <color name="text">#33293A</color>
+    <color name="text_dim">#6B6680</color>
+    <color name="text_off">#B8B3BF</color>
+    <!-- Amber is for filled shapes, with dark content on top. -->
+    <color name="accent">#F7A420</color>
+    <color name="on_accent">#33293A</color>
+    <!-- Amber is too pale to read as text on white, so text and small controls use a deeper one. -->
+    <color name="accent_ink">#9A5600</color>
+    <color name="outline">#E6DED4</color>
+    <color name="banner">#FDEBC8</color>
+    <color name="danger">#D63C2A</color>
+    <!-- Deeper than the accent so the white thumb stands out on it. -->
+    <color name="switch_on">#E2770B</color>
+    <color name="switch_off">#CEC7CF</color>
     <color name="switch_thumb">#FFFFFF</color>
 
     <!-- The ringing screen stays dark in both themes: it lights up in a dark room. -->
-    <color name="ring_bg">#10151B</color>
-    <color name="ring_text">#EEF2F6</color>
-    <color name="ring_text_dim">#9AA6B2</color>
-    <color name="ring_accent">#8CC8F0</color>
-    <color name="ring_on_accent">#0D2B40</color>
+    <color name="ring_bg">#1E1921</color>
+    <color name="ring_text">#F5F0F3</color>
+    <color name="ring_text_dim">#A8A2B4</color>
+    <color name="ring_accent">#F7A420</color>
+    <color name="ring_on_accent">#2A2130</color>
 
     <!-- The rooster and the disc behind it look the same in both themes. -->
     <color name="rooster_amber">#F7A420</color>

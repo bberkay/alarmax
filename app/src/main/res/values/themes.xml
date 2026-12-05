@@ -7,7 +7,7 @@
     <style name="Base.Theme.App" parent="Platform.Theme.App" />
 
     <style name="Theme.App" parent="Base.Theme.App">
-        <item name="android:colorAccent">@color/accent</item>
+        <item name="android:colorAccent">@color/accent_ink</item>
         <item name="android:colorPrimary">@color/bg</item>
         <!-- The window draws the background, so layouts don't paint it a second time. -->
         <item name="android:windowBackground">@color/bg</item>
@@ -47,7 +47,7 @@
     </style>
 
     <style name="Widget.App.TextButton" parent="android:Widget.Material.Button.Borderless">
-        <item name="android:textColor">@color/accent</item>
+        <item name="android:textColor">@color/accent_ink</item>
         <item name="android:textSize">15sp</item>
         <item name="android:textAllCaps">false</item>
         <item name="android:letterSpacing">0</item>
