@@ -21,18 +21,14 @@
     <color name="ring_accent">#8CC8F0</color>
     <color name="ring_on_accent">#0D2B40</color>
 
-    <!-- The rooster and the sky behind it look the same in both themes. -->
-    <color name="rooster_feathers">#FFF1D6</color>
-    <color name="rooster_body">#D2702E</color>
-    <color name="rooster_wing">#A9521F</color>
-    <color name="rooster_tail">#1F3B52</color>
-    <color name="rooster_tail_light">#2B5876</color>
-    <color name="rooster_comb">#E5483B</color>
-    <color name="rooster_beak">#F5A524</color>
-    <color name="rooster_eye">#2B2420</color>
-    <color name="sky">#5FB0E5</color>
-    <color name="sky_top">#4FA8E0</color>
-    <color name="sky_bottom">#9AD3F3</color>
+    <!-- The rooster and the disc behind it look the same in both themes. -->
+    <color name="rooster_amber">#F7A420</color>
+    <color name="rooster_red">#EE4B36</color>
+    <color name="rooster_dark">#45394A</color>
+    <color name="rooster_slate">#5C627B</color>
+    <color name="badge">#FFF1DA</color>
+    <color name="badge_top">#FFF6E6</color>
+    <color name="badge_bottom">#FFE6C2</color>
 
     <!-- Dark icons on the light system bars. -->
     <bool name="light_bars">true</bool>
