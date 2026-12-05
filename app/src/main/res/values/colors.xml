@@ -22,7 +22,11 @@
     <color name="ring_on_accent">#0D2B40</color>
 
     <!-- The rooster and the sky behind it look the same in both themes. -->
-    <color name="rooster_feathers">#FFF8EA</color>
+    <color name="rooster_feathers">#FFF1D6</color>
+    <color name="rooster_body">#D2702E</color>
+    <color name="rooster_wing">#A9521F</color>
+    <color name="rooster_tail">#1F3B52</color>
+    <color name="rooster_tail_light">#2B5876</color>
     <color name="rooster_comb">#E5483B</color>
     <color name="rooster_beak">#F5A524</color>
     <color name="rooster_eye">#2B2420</color>

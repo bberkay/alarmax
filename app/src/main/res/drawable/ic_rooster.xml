@@ -1,35 +1,55 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- A crowing rooster. It keeps clear of the corners, so it also sits inside a circle. -->
+<!-- A crowing rooster: comb up, tail arched. It keeps clear of the corners, so it also sits inside a circle. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="72dp"
     android:height="72dp"
     android:viewportWidth="72"
     android:viewportHeight="72">
-    <!-- Comb -->
+    <!-- Tail: the outer two feathers, then the lighter one between them -->
+    <path
+        android:fillColor="@color/rooster_tail"
+        android:pathData="M29.7,40.73C30.6,24.53 21.6,11.93 13.5,16.43C19.8,17.33 23.4,27.23 23.4,43.43zM25.2,46.13C22.5,38.93 15.3,36.23 9.9,41.63C14.4,41.63 18,45.23 21.6,49.73z" />
+    <path
+        android:fillColor="@color/rooster_tail_light"
+        android:pathData="M27,43.43C26.1,31.73 18,23.63 10.8,29.03C16.2,29.03 19.8,35.33 21.6,46.13z" />
+    <!-- Legs -->
+    <path
+        android:pathData="M36.9,56.48L36.9,62.78M33.75,64.58L36.9,62.78L40.5,64.58M44.1,56.03L44.1,62.33M40.95,64.13L44.1,62.33L47.7,64.13"
+        android:strokeWidth="2"
+        android:strokeColor="@color/rooster_beak"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <!-- Body and wing -->
+    <path
+        android:fillColor="@color/rooster_body"
+        android:pathData="M26.1,43.43C26.1,35.33 33.3,31.73 42.3,32.63C49.5,33.53 54,38.93 53.1,45.23C52.2,52.43 45.9,56.93 38.7,56.93C31.5,56.93 26.1,51.53 26.1,43.43z" />
+    <path
+        android:fillColor="@color/rooster_wing"
+        android:pathData="M32.4,41.63C36.9,38.03 45,39.83 47.7,45.23C44.1,50.63 36.9,51.53 32.4,47.03z" />
+    <!-- Comb, behind the head -->
     <path
         android:fillColor="@color/rooster_comb"
-        android:pathData="M18,18.5a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0M24,12.5a7,7 0 1,0 14,0a7,7 0 1,0 -14,0M34,17a5.5,5.5 0 1,0 11,0a5.5,5.5 0 1,0 -11,0" />
-    <!-- Neck -->
+        android:pathData="M45.45,15.53L44.55,9.68L47.88,12.65L49.5,7.61L51.84,12.11L54.9,9.23L55.08,15.08z"
+        android:strokeWidth="1"
+        android:strokeColor="@color/rooster_comb"
+        android:strokeLineJoin="round" />
+    <!-- Neck feathers and head -->
     <path
         android:fillColor="@color/rooster_feathers"
-        android:pathData="M17.5,33C16.5,45 15.5,53 14,60q4,5 8,0q4,5 8,0q4,5 8,0q4,5 8,0C46,53 46.2,44 46.5,33z" />
-    <!-- Head -->
-    <path
-        android:fillColor="@color/rooster_feathers"
-        android:pathData="M17,31a15,15 0 1,0 30,0a15,15 0 1,0 -30,0" />
+        android:pathData="M39.6,37.13C41.4,29.92 44.1,24.53 45.45,19.13L55.35,20.02C55.8,26.33 55.8,32.63 53.1,40.73L50.4,44.33L48.15,41.18L45.9,45.23L43.65,40.73L40.95,42.98zM56.07,18.23a5.67,5.67 0 1,1 -11.34,0a5.67,5.67 0 1,1 11.34,0" />
     <!-- Beak, open -->
     <path
         android:fillColor="@color/rooster_beak"
-        android:pathData="M45,24.5L59.5,28L45,32zM45,33L55,37L45,38.5z"
-        android:strokeWidth="1.6"
+        android:pathData="M55.08,15.53L62.1,15.08L55.8,19.58zM55.62,20.02L60.3,21.83L54.9,22.73z"
+        android:strokeWidth="0.9"
         android:strokeColor="@color/rooster_beak"
         android:strokeLineJoin="round" />
-    <!-- Wattle -->
+    <!-- Wattle, in front of the neck -->
     <path
         android:fillColor="@color/rooster_comb"
-        android:pathData="M42.5,45.5a4,6.5 0 1,0 8,0a4,6.5 0 1,0 -8,0" />
+        android:pathData="M52.2,25.88a1.98,3.6 0 1,0 3.96,0a1.98,3.6 0 1,0 -3.96,0" />
     <!-- Eye -->
     <path
         android:fillColor="@color/rooster_eye"
-        android:pathData="M35,27.5a2.5,2.5 0 1,0 5,0a2.5,2.5 0 1,0 -5,0" />
+        android:pathData="M50.63,17.33a1.13,1.13 0 1,0 2.25,0a1.13,1.13 0 1,0 -2.25,0" />
 </vector>
