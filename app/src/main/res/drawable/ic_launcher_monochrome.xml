@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- One dp less on top than below: the bells make the drawing top-heavy, and this centres it. -->
+<!-- The logo at half the size of the launcher canvas. The insets are fractions because a launcher
+     draws icons at its own pixel size, where dp insets come out too small. Slightly less on top
+     than below: the bells make the drawing top-heavy, and this puts its middle on the icon's. -->
 <inset xmlns:android="http://schemas.android.com/apk/res/android"
     android:drawable="@drawable/ic_logo_mono"
-    android:insetBottom="28dp"
-    android:insetLeft="27dp"
-    android:insetRight="27dp"
-    android:insetTop="26dp" />
+    android:insetBottom="25.8%"
+    android:insetLeft="25%"
+    android:insetRight="25%"
+    android:insetTop="24.2%" />
