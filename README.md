@@ -18,7 +18,7 @@ no ads, no subscriptions.
 
 ---
 
-## ✨ Features
+## Features
 
 - **Any number of alarms** — tap **+**, spin the wheels to a time, **Save**.
   Tap a card to change or delete it; flip its switch to turn it on or off.
@@ -32,7 +32,7 @@ no ads, no subscriptions.
 - **Full-screen ringing** over the lock screen, with a big **Dismiss** button.
 - **Reschedules automatically** after reboot, time changes, and app updates.
 
-## 🔔 How ringing works
+## How ringing works
 
 - Schedules with `AlarmManager.setAlarmClock(...)` — the strongest exact-alarm
   API that is exempt from Doze. Falls back to `setAndAllowWhileIdle` if
@@ -64,13 +64,13 @@ no ads, no subscriptions.
   on screen. Your phone's sounds are looked up on a background thread, and
   only when you open the list.
 
-## 🔒 Privacy
+## Privacy
 
 Alarmax is **100% on-device**: no accounts, no tracking, no analytics, and
 **no network code at all** — the app doesn't even request the `INTERNET`
 permission. Alarms are stored locally on your phone and nowhere else.
 
-## ⚠️ Honest limits
+## Honest limits
 
 > [!WARNING]
 > No app can *guarantee* ringing on every device: **hardware mute, a broken
@@ -158,38 +158,6 @@ the debug and release APKs and uploads both as workflow artifacts (Actions
 tab → the run → Artifacts). Pushing a version tag such as `v1.0.0` also
 publishes a GitHub Release with the release APK attached.
 
-## 🧩 Tech stack
-
-|            |                                         |
-| ---------- | --------------------------------------- |
-| Language   | Java 17                                 |
-| Platform   | Android (framework APIs only)           |
-| Dependencies | **None** — no AndroidX, no third-party libraries |
-| Networking | None — fully offline                    |
-| Storage    | `SharedPreferences` (local only)        |
-
-<details>
-<summary>📁 Source layout</summary>
-
-```
-app/src/main/java/io/github/bberkay/alarm/
-├── MainActivity.java       # Alarm list
-├── AlarmEditor.java        # Add / edit alarm sheet
-├── AlarmRingActivity.java  # Full-screen ringing screen
-├── AlarmService.java       # Foreground service that plays the sound
-├── AlarmScheduler.java     # Registers the next alarm with AlarmManager
-├── AlarmReceiver.java      # Fires when an alarm is due
-├── BootReceiver.java       # Reschedules after reboot / time changes
-├── AlarmStore.java         # Local storage for alarms
-├── SoundPicker.java        # Built-in beep + system alarm sounds
-├── DualOutputPlayer.java   # Speaker + headset playback (best effort)
-├── ToneSynth.java          # Synthesized fallback beep
-├── Alarm.java              # Alarm model
-└── Format.java             # Time formatting helpers
-```
-
-</details>
-
-## 📄 License
+## License
 
 Released under the [MIT License](LICENSE).
