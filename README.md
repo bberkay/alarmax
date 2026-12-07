@@ -49,7 +49,7 @@ no ads, no subscriptions.
   play at once**. Android normally routes to a single output, so whether both
   physically sound depends on your phone's audio hardware.
 
-## ⚡ Built to stay fast
+## Built to stay fast
 
 - **No libraries at all** — not even AndroidX. Only framework widgets, so the
   release APK is about **45 KB**.
