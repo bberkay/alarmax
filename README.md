@@ -85,7 +85,7 @@ permission. Alarms are stored locally on your phone and nowhere else.
 - Alarms that fall in the same minute ring once, and an alarm that comes due
   while another is still ringing joins it rather than starting over.
 
-## 🛠️ Build
+## Build
 
 ### Requirements
 
