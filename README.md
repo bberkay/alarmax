@@ -57,10 +57,44 @@ fetches Gradle 9.5.0; the project uses Android Gradle Plugin 9.3.1, compileSdk 3
 
 ```sh
 ./gradlew assembleDebug        # -> app/build/outputs/apk/debug/app-debug.apk
-./gradlew assembleRelease      # -> app/build/outputs/apk/release/app-release-unsigned.apk
+./gradlew assembleRelease      # -> app/build/outputs/apk/release/app-release[-unsigned].apk
 ```
 Install: `adb install -r app/build/outputs/apk/debug/app-debug.apk`
 
-The release build is shrunk with R8 and comes out unsigned; sign it before installing.
+The release build is shrunk with R8. Without a signing key it comes out
+unsigned (`app-release-unsigned.apk`); sign it before installing.
+
+### Continuous integration
+
+The **Build APK** workflow (`.github/workflows/build.yml`) runs on every push
+to `main`, every pull request, and manually via **Run workflow**. It builds the
+debug and release APKs, uploads both as workflow artifacts (Actions tab -> the
+run -> Artifacts), and pushing a version tag such as `v1.0.0` also publishes a
+GitHub Release with the release APK attached.
+
+### Signing the release
+
+Create `key.properties` at the repo root (git-ignored - never commit it or your
+keystore) and point it at your key:
+
+```properties
+storeFile=../release.jks
+storePassword=...
+keyAlias=...
+keyPassword=...
+```
+
+For CI-signed releases, add these repository secrets instead; the workflow
+decodes the keystore and writes `key.properties` for the build:
+
+| Secret                      | Value                      |
+| --------------------------- | -------------------------- |
+| `ANDROID_KEYSTORE_BASE64`   | `base64 -w 0 release.jks`  |
+| `ANDROID_KEYSTORE_PASSWORD` | Keystore password          |
+| `ANDROID_KEY_ALIAS`         | Key alias                  |
+| `ANDROID_KEY_PASSWORD`      | Key password               |
+
+Without the secrets, CI still builds successfully, but the release APK is
+uploaded unsigned and the release notes warn about it.
 
 No third-party libraries. 100% on-device; the app has no network code.

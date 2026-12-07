@@ -15,6 +15,7 @@ local.properties
 *.aab
 *.jks
 *.keystore
+key.properties
 
 # OS
 .DS_Store
