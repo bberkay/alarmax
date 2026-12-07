@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
+<!-- One dp less on top than below: the bells make the drawing top-heavy, and this centres it. -->
 <inset xmlns:android="http://schemas.android.com/apk/res/android"
     android:drawable="@drawable/logo"
-    android:inset="24dp" />
+    android:insetBottom="28dp"
+    android:insetLeft="27dp"
+    android:insetRight="27dp"
+    android:insetTop="26dp" />
