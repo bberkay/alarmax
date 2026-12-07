@@ -1,22 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- The clock as a one-colour outline, for the status bar and themed launcher icons. -->
+<!-- The logo in one colour, for the status bar and themed launcher icons. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="24dp"
     android:height="24dp"
     android:viewportWidth="72"
     android:viewportHeight="72">
+    <!-- Bells -->
     <path
-        android:pathData="M9,36a27,27 0 1,0 54,0a27,27 0 1,0 -54,0"
+        android:pathData="M9.2,22.1A32,32 0 0,1 18.6,12.7M53.4,12.7A32,32 0 0,1 62.8,22.1"
+        android:strokeWidth="8.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+    <!-- Clock body -->
+    <path
+        android:pathData="M12.8,39.5a23.2,23.2 0 1,0 46.4,0a23.2,23.2 0 1,0 -46.4,0"
         android:strokeWidth="6"
         android:strokeColor="#FFFFFF" />
+    <!-- Lightning bolt -->
     <path
-        android:pathData="M36,36L27.3,41"
-        android:strokeWidth="9"
+        android:fillColor="#FFFFFF"
+        android:pathData="M41.5,23.9L38.6,36.3L47.7,36.3L30.4,54.8L33.4,42.4L24.4,42.4z"
+        android:strokeWidth="1.4"
         android:strokeColor="#FFFFFF"
-        android:strokeLineCap="round" />
-    <path
-        android:pathData="M36,36L36,21"
-        android:strokeWidth="6.5"
-        android:strokeColor="#FFFFFF"
-        android:strokeLineCap="round" />
+        android:strokeLineJoin="round" />
 </vector>

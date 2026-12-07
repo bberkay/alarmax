@@ -27,11 +27,9 @@
     <color name="ring_on_accent">#2A2130</color>
 
     <!-- The logo looks the same in both themes. -->
-    <color name="logo_face">#F7A420</color>
-    <color name="logo_face_top">#FFBC4D</color>
-    <color name="logo_hour">#45394A</color>
-    <color name="logo_minute">#FFF6E6</color>
-    <color name="logo_dot">#EE4B36</color>
+    <color name="logo_ring">#FF5C14</color>
+    <color name="logo_bell">#FDA216</color>
+    <color name="logo_background">#FFFFFF</color>
 
     <!-- Dark icons on the light system bars. -->
     <bool name="light_bars">true</bool>
