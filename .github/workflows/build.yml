@@ -76,6 +76,19 @@ jobs:
           chmod +x gradlew
           ./gradlew assembleDebug assembleRelease --stacktrace --no-daemon
 
+      # Gradle's default output is app-release.apk; give the uploaded/published
+      # file a recognizable name: alarmax-v<tag>.apk on tags (e.g.
+      # alarmax-v1.0.2.apk), alarmax-<short-sha>.apk otherwise.
+      - name: Rename release APK
+        run: |
+          if [[ "$GITHUB_REF" == refs/tags/* ]]; then
+            APK_NAME="alarmax-${GITHUB_REF_NAME}.apk"
+          else
+            APK_NAME="alarmax-${GITHUB_SHA::7}.apk"
+          fi
+          mv app/build/outputs/apk/release/*.apk "app/build/outputs/apk/release/$APK_NAME"
+          echo "Renamed release APK to $APK_NAME"
+
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
         with:

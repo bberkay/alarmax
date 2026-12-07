@@ -156,7 +156,9 @@ The **Build APK** workflow (`.github/workflows/build.yml`) runs on every push
 to `main`, every pull request, and manually via **Run workflow**. It builds
 the debug and release APKs and uploads both as workflow artifacts (Actions
 tab → the run → Artifacts). Pushing a version tag such as `v1.0.0` also
-publishes a GitHub Release with the release APK attached.
+publishes a GitHub Release with the release APK attached. The release APK
+is renamed from Gradle's default `app-release.apk` to `alarmax-v<tag>.apk`
+(e.g. `alarmax-v1.0.2.apk`); non-tag builds use `alarmax-<short-sha>.apk`.
 
 ## License
 
