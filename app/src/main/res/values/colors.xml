@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- The palette is the rooster's: its amber, its red, its plum and its slate. -->
+    <!-- The palette: amber for what you press, plum for text and dark surfaces, slate for the quiet parts. -->
     <color name="bg">#FAF6F0</color>
     <color name="surface">#FFFFFF</color>
     <color name="text">#33293A</color>
@@ -26,14 +26,12 @@
     <color name="ring_accent">#F7A420</color>
     <color name="ring_on_accent">#2A2130</color>
 
-    <!-- The rooster and the disc behind it look the same in both themes. -->
-    <color name="rooster_amber">#F7A420</color>
-    <color name="rooster_red">#EE4B36</color>
-    <color name="rooster_dark">#45394A</color>
-    <color name="rooster_slate">#5C627B</color>
-    <color name="badge">#FFF1DA</color>
-    <color name="badge_top">#FFF6E6</color>
-    <color name="badge_bottom">#FFE6C2</color>
+    <!-- The logo looks the same in both themes. -->
+    <color name="logo_face">#F7A420</color>
+    <color name="logo_face_top">#FFBC4D</color>
+    <color name="logo_hour">#45394A</color>
+    <color name="logo_minute">#FFF6E6</color>
+    <color name="logo_dot">#EE4B36</color>
 
     <!-- Dark icons on the light system bars. -->
     <bool name="light_bars">true</bool>
